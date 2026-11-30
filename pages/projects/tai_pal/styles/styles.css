@@ -1,0 +1,151 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oooh+Baby&family=Caveat&display=swap');
+
+
+/* Colors:
+
+Cream: #fbf7ed
+
+Sage: #5E8C61
+
+Evergreen: #24402f
+
+Sand: #e7d0b1
+
+*/
+
+/* General Styles */
+
+body {
+    font-family: 'Caveat', sans-serif;
+    font-size: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+h2, h3 {
+    font-family: 'Oooh Baby', cursive;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 200px;
+}
+
+nav {
+    width: 30vw;
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.3em;
+    padding: 0 40px;
+    align-items: center;
+}
+
+/* Footer */
+
+.footer_main {
+    display: flex;
+    justify-content: space-around;
+    align-items: top;
+}
+
+footer img {
+    width: 50px;
+    margin: 5px;
+}
+
+footer p, footer a {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+footer h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    opacity: 50%;
+}
+
+.contact_us, .address, .follow_us {
+    text-align: center;
+}
+
+/* Home page */
+
+#content_home {
+    background-image: url("../images/taiwan.jpg");
+    background-color: #fbf7ed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#content_home a:hover {
+    color: #fbf7ed;
+}
+
+#main_home {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    padding-top: 25px;
+    font-size: 1.1em;
+}
+
+#main_home h2 {
+    font-size: 2.5em;
+    margin: 5px 20px;
+}
+
+#discover {
+    justify-self: right;
+}
+
+#the_beauty {
+    justify-self: center;
+    grid-row: 2/3;
+    grid-column: 2/3;
+}
+
+#of_taiwan {
+    grid-row: 3/4;
+    grid-column: 3/4;
+}
+
+#main_desc {
+    grid-row: 4/5;
+    grid-column: 3/4;
+    padding: 30px 100px;
+    padding-right: 250px;
+}
+
+#destination_list {
+    grid-row: 4/5;
+    grid-column: 1/2;
+    padding: 30px 100px;
+    padding-left: 250px;
+}
+
+#destination_list ul {
+    list-style-type: "—  ";
+}
+
+#footer_home {
+    color: #fbf7ed;
+}
+
+#footer_home a:hover {
+    color: #e7d0b1;
+}
