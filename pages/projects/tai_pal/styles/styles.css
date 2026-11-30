@@ -41,10 +41,11 @@ header {
 
 .logo {
     width: 200px;
+    padding-left: 25px;
 }
 
 nav {
-    width: 30vw;
+    width: 33.3vw;
     display: flex;
     justify-content: space-around;
     font-size: 1.3em;
@@ -58,6 +59,7 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: top;
+    margin: 20px;
 }
 
 footer img {
@@ -127,19 +129,26 @@ footer h3 {
 #main_desc {
     grid-row: 4/5;
     grid-column: 3/4;
-    padding: 30px 100px;
-    padding-right: 250px;
+    padding: 20px;
+    margin: 20px 10vw auto 0;
+    background-color: rgba(251, 247, 237, .3);
 }
 
 #destination_list {
     grid-row: 4/5;
     grid-column: 1/2;
-    padding: 30px 100px;
-    padding-left: 250px;
+    padding: 20px;
+    margin: 20px 0 auto 10vw;
+    background-color: rgba(251, 247, 237, .3);
+}
+
+#destination_list h3 {
+    margin-top: 0;
 }
 
 #destination_list ul {
     list-style-type: "—  ";
+    margin-bottom: 0;
 }
 
 #footer_home {
