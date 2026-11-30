@@ -21,6 +21,7 @@ body {
     font-size: 22px;
     padding: 0;
     margin: 0;
+    background-color: #fbf7ed;
 }
 
 h2, h3 {
@@ -89,7 +90,6 @@ footer h3 {
 
 #content_home {
     background-image: url("../images/taiwan.jpg");
-    background-color: #fbf7ed;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
