@@ -18,7 +18,39 @@
                 </nav>
             </header>
             <main id="main_plan">
-            
+                <form>
+                    <h2>Let's Plan Your Adventure</h2>
+                    <p><strong>Interested in visiting Taiwan?</strong> Fill out the form below and tell us a little about your travel plans. We’ll use the information to help you plan your trip.</p>
+                    <label for="name">Full Name*</label>
+                    <input name="name" required>
+                    <label for="email">Email*</label>
+                    <input name="email" type="email" required>
+                    <label for="phone">Phone Number</label>
+                    <input name="phone" type="tel" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}">
+                    <label for="tour">Choose Your Tour*</label>
+                    <select name="tour" required>
+                        <option value="">Select a tour</option>
+                        <option value="northern_taiwan">Northern Taiwan</option>
+                        <option value="central_taiwan">Central Taiwan</option>
+                        <option value="southern_taiwan">Southern Taiwan</option>
+                        <option value="eastern_taiwan">Eastern Taiwan</option>
+                        <option value="across_taiwan">Across Taiwan</option>
+                    </select>
+                    <label for="travelers">Number of Travelers*</label>
+                    <input name="travelers" type="number" required>
+                    <label for="start">Start Date*</label>
+                    <input name="start" type="date" required>
+                    <label for="end">End Date*</label>
+                    <input name="end" type="date" required>
+                    <p>Have you ever been to Taiwan?</p>
+                    <input name="visited_yes" type="radio">
+                    <label for="visited_yes">Yes</label>
+                    <input name="visited_no" type="radio">
+                    <label for="visited_no">No</label>
+                    <label for="message_box">Message Box</label>
+                    <textarea name="message_box" placeholder="Message box for questions or special requests."></textarea>
+                    <input name="submit" type="submit">
+                </form>
             </main>
             <footer id="footer_plan">
                 <div class="footer_main">
